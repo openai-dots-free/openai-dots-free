@@ -1,0 +1,9 @@
+dot_name: inbox-triage
+engine: gpt-6.2-sol
+time_budget_minutes: 45
+cloud_browser: enabled
+connectors:
+  - slack
+  - teams
+  - github
+  - linear
